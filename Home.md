@@ -38,7 +38,6 @@ Library for analysing Dataset<br><br>
 ### > Reading Files
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/gathering2.png"><br><br>
 ### > Reading Files as specific index<br>
-<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/gathering2.png"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/gathering3.png"><br>
 Now we see the dataframe as specific index<br><br>
 ## Step 2 - Exploring Data
