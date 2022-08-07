@@ -69,9 +69,12 @@ Now we see the dataframe as specific index<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing6.PNG"><br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing7.PNG"><br><br>
 ### > Sorting values of Data Frames<br><br>
-<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing6.PNG"><br>
-<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing7.PNG"><br>
-<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing6.PNG"><br>
-<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing7.PNG"><br>
-<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing6.PNG"><br>
-<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing7.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting2.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting3.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting4.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting5.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting6.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting7.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting8.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting9.PNG"><br>
