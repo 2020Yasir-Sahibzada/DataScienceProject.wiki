@@ -114,9 +114,11 @@ Now we see the dataframe as specific index<br><br>
 ### > Subsetting row of DataFrame - Working with loc
 #### Subsetting a data is the process of selecting a set of desired rows and columns from the data frame.<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sub.PNG"><br>
-<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sub2.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sub2.PNG"><br><br>
+#### For selecting specific row<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sub3.PNG"><br>
-<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sub4.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sub4.PNG"><br><br>
+#### Selecting row as range<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sub5.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sub6.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sub7.PNG"><br>
