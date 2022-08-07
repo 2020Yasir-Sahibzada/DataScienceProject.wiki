@@ -153,6 +153,7 @@ This method replaces the specified value with another specified value.<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean9.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean10.PNG"><br><br>
 ### > Dropping Null values
+This method drop null values, if 0 drop rows with null values and if 1 drop columns with missing values.<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/drop.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/drop2.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/drop3.PNG"><br>
