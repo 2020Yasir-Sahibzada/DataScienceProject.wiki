@@ -57,4 +57,14 @@ Now we see the dataframe as specific index<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/ExploringTitle.png"><br><br>
 #### Upper Function<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Exploringupper.png"><br><br>
-### > Describing DataSet
+### > Describing a DataSet
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Descibing.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing2.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing3.PNG"><br><br>
+#### Describe Only Integer Value<br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing4.PNG"><br><br>
+#### All Type of Values Description<br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing5.PNG"><br><br>
+#### Only Object Type of Values Description<br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing6.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing7.PNG"><br><br>
