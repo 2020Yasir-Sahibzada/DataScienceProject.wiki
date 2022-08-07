@@ -93,3 +93,7 @@ Now we see the dataframe as specific index<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/filtering11.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/filtering12.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/filtering13.PNG"><br>
+### > True False
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/truefasle.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/truefasle2.PNG"><br>
+### > Grouping Data Frame
