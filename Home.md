@@ -148,6 +148,7 @@ Now we see the dataframe as specific index<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean6.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean7.PNG"><br><br>
 ### > Replacing values in Data Frame
+This method replaces the specified value with another specified value.<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean8.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean9.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean10.PNG"><br><br>
