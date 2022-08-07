@@ -33,28 +33,28 @@ From all the Data available, we can bring out some neat insights or conclusions 
 And so….
 
 ## Step 1 - Gathering Data
-<img src="https://github.com/Mohibullah-Alokozay/DataScienceProject/blob/main/wikiImg/gathering1.png"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/gathering1.png"><br><br>
 Library for analysing Dataset<br><br>
 ### > Reading Files
-<img src="https://github.com/Mohibullah-Alokozay/DataScienceProject/blob/main/wikiImg/gathering2.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/gathering2.PNG"><br><br>
 ### > Reading Files as specific index<br>
-<img src="https://github.com/Mohibullah-Alokozay/DataScienceProject/blob/main/wikiImg/gathering2.PNG"><br><br>
-<img src="https://github.com/Mohibullah-Alokozay/DataScienceProject/blob/main/wikiImg/gathering3.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/gathering2.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/gathering3.PNG"><br>
 Now we see the dataframe as specific index<br><br>
 ## Step 2 - Exploring Data
 ### > Functions
 #### Math functions
-<img src="https://github.com/Mohibullah-Alokozay/DataScienceProject/blob/main/wikiImg/exploringMath.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/exploringMath.PNG"><br><br>
 #### Head & Tail for getting first and last data form dataset<br>
-<img src="https://github.com/Mohibullah-Alokozay/DataScienceProject/blob/main/wikiImg/ExploringHead.PNG"><br><br>
-<img src="https://github.com/Mohibullah-Alokozay/DataScienceProject/blob/main/wikiImg/EploringTail.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/ExploringHead.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/EploringTail.PNG"><br><br>
 #### Counting value of each<br>
-<img src="https://github.com/Mohibullah-Alokozay/DataScienceProject/blob/main/wikiImg/ExploringValuescount.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/ExploringValuescount.PNG"><br><br>
 ### > Manipulate String<br><br>
 #### Unique values<br>
-<img src="https://github.com/Mohibullah-Alokozay/DataScienceProject/blob/main/wikiImg/ExploringUnique.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/ExploringUnique.PNG"><br><br>
 #### Title Function<br>
-<img src="https://github.com/Mohibullah-Alokozay/DataScienceProject/blob/main/wikiImg/ExploringTitle.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/ExploringTitle.PNG"><br><br>
 #### Upper Function<br>
-<img src="https://github.com/Mohibullah-Alokozay/DataScienceProject/blob/main/wikiImg/Exploringupper.PNG"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Exploringupper.PNG"><br><br>
 ### > Describing DataSet
