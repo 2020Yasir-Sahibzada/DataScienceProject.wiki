@@ -69,6 +69,7 @@ Now we see the dataframe as specific index<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing6.PNG"><br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing7.PNG"><br><br>
 ### > Sorting values of Data Frames<br><br>
+#### It's is used to sort a DataFrame by it's row and column values.<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting2.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting3.PNG"><br>
@@ -80,6 +81,7 @@ Now we see the dataframe as specific index<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting8.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting9.PNG"><br>
 ### > Filtering Data Frame
+#### Filter the DataFrame for rows and columns.<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/filtering.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/filtering2.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/filtering3.PNG"><br>
@@ -97,7 +99,7 @@ Now we see the dataframe as specific index<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/truefalse.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/truefalse2.PNG"><br>
 ### > Grouping Data Frame
-#### Grouping is used to have groups according to its grouped value<br>
+#### Grouping allows us to split data into separate groups to perform computations for better analysis.<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/group.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/group2.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/group3.PNG"><br>
