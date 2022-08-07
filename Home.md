@@ -1,4 +1,4 @@
-### Welcome to the DataScienceProject wiki!
+#### Welcome to the DataScienceProject wiki!
 
 ## About DataSet
 Zomato is one of the most-used apps to find food and restaurants in and around one locality to order and check reviews. Zomato has not only solved the problem of ordering food sitting at your home but also has provided a single platform to know more details about each restaurant. This tabular dataset consists of all restaurants in Bangalore. Most of the people here are dependent mainly on the restaurant food as they don’t have time to cook for themselves.
