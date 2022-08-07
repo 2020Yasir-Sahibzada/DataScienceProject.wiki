@@ -38,7 +38,7 @@ Library for analysing Dataset<br><br>
 ### > Reading Files
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/gathering2.png"><br><br>
 ### > Reading Files as specific index<br>
-<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/gathering2.png"><br><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/gathering2.png"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/gathering3.png"><br>
 Now we see the dataframe as specific index<br><br>
 ## Step 2 - Exploring Data
@@ -50,7 +50,7 @@ Head & Tail for getting first and last data form dataset<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/EploringTail.png"><br><br>
 Counting value of each<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/ExploringValuescount.png"><br><br>
-### > Manipulate String<br><br>
+### > Manipulate String
 Unique values<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/ExploringUnique.png"><br><br>
 Title Function<br>
@@ -68,7 +68,7 @@ All Type of Values Description<br>
 Only Object Type of Values Description<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing6.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/Describing7.PNG"><br><br>
-### > Sorting values of Data Frames<br><br>
+### > Sorting values of Data Frame
 It's is used to sort a DataFrame by it's row and column values.<br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting.PNG"><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/sorting2.PNG"><br>
