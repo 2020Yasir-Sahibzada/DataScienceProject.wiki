@@ -138,4 +138,16 @@ Now we see the dataframe as specific index<br><br>
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/mapping3.PNG"><br>
 ### > Checking Duplicate in Data Frame
 <img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/duplicate.PNG"><br>
-
+## Step 3 - Cleaning Data
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean.PNG"><br>
+### > Finding null values
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean2.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean3.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean4.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean5.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean6.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean7.PNG"><br>
+### > Replacing values in Data Frame
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean8.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean9.PNG"><br>
+<img src="https://github.com/2020Yasir-Sahibzada/DataScienceProject/blob/main/wikiImg/clean10.PNG"><br>
